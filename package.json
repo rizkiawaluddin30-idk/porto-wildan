@@ -1,0 +1,17 @@
+{
+  "name": "wildan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editorial Assurance Dossier for Wildan Musyafa Hadzami, CTT, CPTT — built with Rust + WebAssembly + TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:wasm": "wasm-pack build wasm-engine --target web --out-dir ../src/wasm/pkg"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
