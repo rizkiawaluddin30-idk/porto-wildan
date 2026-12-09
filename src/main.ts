@@ -18,8 +18,8 @@ app.innerHTML = `
     <div class="container header-inner">
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
         <a href="#competencies">Competencies</a>
+        <a href="#experience">Experience</a>
         <a href="#credentials">Credentials</a>
       </nav>
     </div>
@@ -94,11 +94,37 @@ app.innerHTML = `
       </div>
     </section>
 
+    <section id="competencies" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2 class="section-title">Core Competencies</h2>
+          <span class="section-kicker">02 / Capabilities</span>
+        </div>
+
+        <div class="competency-grid">
+          ${profile.competencies
+            .map(
+              (pillar, index) => `
+            <div class="competency-card" data-reveal style="--reveal-delay: ${60 + index * 110}ms">
+              <h3 class="competency-title">${pillar.title}</h3>
+              <div class="competency-tags">
+                ${pillar.items
+                  .map((skill) => `<span class="competency-tag">${skill}</span>`)
+                  .join('')}
+              </div>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+    </section>
+
     <section id="experience" class="section">
       <div class="container">
         <div class="section-header" data-reveal>
           <h2 class="section-title">Experience</h2>
-          <span class="section-kicker">02 / Ledger</span>
+          <span class="section-kicker">03 / Ledger</span>
         </div>
 
         <div class="timeline">
@@ -129,32 +155,6 @@ app.innerHTML = `
                 <p class="exp-summary">${exp.summary}</p>
               </div>
             </article>
-          `
-            )
-            .join('')}
-        </div>
-      </div>
-    </section>
-
-    <section id="competencies" class="section">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <h2 class="section-title">Core Competencies</h2>
-          <span class="section-kicker">03 / Capabilities</span>
-        </div>
-
-        <div class="competency-grid">
-          ${profile.competencies
-            .map(
-              (pillar, index) => `
-            <div class="competency-card" data-reveal style="--reveal-delay: ${60 + index * 110}ms">
-              <h3 class="competency-title">${pillar.title}</h3>
-              <div class="competency-tags">
-                ${pillar.items
-                  .map((skill) => `<span class="competency-tag">${skill}</span>`)
-                  .join('')}
-              </div>
-            </div>
           `
             )
             .join('')}
