@@ -2,6 +2,7 @@ import './styles/main.css';
 import { profile } from './data/profile';
 import { initEngine } from './wasm/engine';
 import { setupMotion } from './utils/motion';
+import { renderAtsCv } from './components/AtsCvPrint';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 
@@ -299,6 +300,8 @@ app.innerHTML = `
       </div>
     </div>
   </div>
+
+  ${renderAtsCv(profile)}
 `;
 
 function revealAllForPrint(): void {

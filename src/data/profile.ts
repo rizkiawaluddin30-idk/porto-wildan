@@ -6,6 +6,7 @@ export interface ExperienceItem {
   logo: string;
   logoAlt: string;
   summary: string;
+  highlights?: string[];
 }
 
 export interface CompetencyPillar {
@@ -70,6 +71,10 @@ export const profile = {
       logoAlt: 'PwC Indonesia logo',
       summary:
         'Performed assurance procedures and audit fieldwork for clients in the Energy, Utilities & Resources (EU&R) industry, including audit documentation, substantive testing, and internal control testing tailored to industry-specific operations and transactions.',
+      highlights: [
+        'Performed assurance procedures and audit fieldwork for clients in the Energy, Utilities & Resources (EU&R) industry.',
+        'Prepared audit documentation and executed substantive testing and internal control testing tailored to industry-specific operations and transactions.',
+      ],
     },
     {
       company: 'RSM Indonesia',
@@ -79,6 +84,10 @@ export const profile = {
       logoAlt: 'RSM Indonesia logo',
       summary:
         'Supported audit engagements by performing audit fieldwork, preparing working papers, conducting substantive and internal control testing, and participating in inventory observations.',
+      highlights: [
+        'Supported audit engagements by performing audit fieldwork and preparing structured audit working papers.',
+        'Conducted substantive testing, internal control testing, and participated in client inventory observations.',
+      ],
     },
     {
       company: 'KPP Singosari',
@@ -88,6 +97,9 @@ export const profile = {
       logoAlt: 'KPP Singosari (DJP) logo',
       summary:
         'Assisted individual taxpayers (WP Orang Pribadi) across various taxpayer categories with the preparation and filing of their Annual Income Tax Returns (SPT Tahunan).',
+      highlights: [
+        'Assisted individual taxpayers (WP Orang Pribadi) across various taxpayer categories in preparing and filing Annual Income Tax Returns (SPT Tahunan).',
+      ],
     },
   ] as ExperienceItem[],
   competencies: [
@@ -137,5 +149,6 @@ export const profile = {
     email: 'wildanhadzami20@gmail.com',
     linkedin: 'https://www.linkedin.com/in/wildan-musyafa-hadzami-857b2b384',
     instagram: 'https://www.instagram.com/wildan_hadzami/',
+    website: 'https://porto-wildan-rizki-awaluddins-projects.vercel.app',
   },
 };
